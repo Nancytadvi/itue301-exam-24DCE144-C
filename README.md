@@ -34,7 +34,7 @@
 ## 4. Folder Structure
 
 ```text
-itue301-exam-24DCE144-A/
+itue301-exam-24DCE144-C/
 ├── frontend/
 │   ├── public/
 │   │   └── favicon.svg
