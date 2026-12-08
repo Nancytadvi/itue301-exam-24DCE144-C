@@ -10,6 +10,9 @@ node_modules/
 dist/
 build/
 
+# Local evidence folder (kept locally for PDF report)
+evidence/
+
 # Logs
 *.log
 npm-debug.log*
